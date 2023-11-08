@@ -19,6 +19,11 @@
 ### 1.Moving Unit Wheel
 ### 2.Indication of ON/OFF
 ### 3.Brush Motion
+![Screenshot 2023-11-08 at 12 53 48 PM](https://github.com/R-Division-2023-24-Odd/Repo-04/assets/147175306/152776c1-7601-4806-84d5-385fc4d5fe0b)
+
 ### 4.Obstacle Detection
+![Screenshot 2023-11-08 at 12 47 47 PM](https://github.com/R-Division-2023-24-Odd/Repo-04/assets/147175306/7dc8d4b2-1e3c-4e91-90c2-f7865e598bc2)
+
 ### 5.Bluetooth motion control
+![Screenshot 2023-11-08 at 12 49 34 PM](https://github.com/R-Division-2023-24-Odd/Repo-04/assets/147175306/ff29eb01-eae8-4753-a17c-f70c31c0b3ca)
 
