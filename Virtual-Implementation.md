@@ -17,5 +17,8 @@
 
 # 2.Circuit
 ### 1.Moving Unit Wheel
-### 2.Indication of on
+### 2.Indication of ON/OFF
+### 3.Brush Motion
+### 4.Obstacle Detection
+### 5.Bluetooth motion control
 
