@@ -42,8 +42,14 @@
 
 # 3.Flow chart
 ### 1.Cleaning unit
+![c-unit](https://github.com/R-Division-2023-24-Odd/Repo-04/assets/149150438/92872831-2d43-48a4-89f5-2339512442b4)
+
 ### 2.Storing unit 
+![s-unit](https://github.com/R-Division-2023-24-Odd/Repo-04/assets/149150438/a5b1e62d-fb6e-42ac-a14f-20947c3c1b80)
+
 ### 3.Indication unit
+![i-unit](https://github.com/R-Division-2023-24-Odd/Repo-04/assets/149150438/9837dec0-f671-4524-9986-5c2559ad7946)
+
 
 # 4.2D diagram
 ![IMG_9047](https://github.com/R-Division-2023-24-Odd/Repo-04/assets/147175306/79a5e417-314a-4059-9020-8b166962379e)
