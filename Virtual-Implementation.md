@@ -40,3 +40,8 @@
 ### 2.Storing unit 
 ### 3.Indication unit
 
+# 4.2D diagram
+![IMG_9047](https://github.com/R-Division-2023-24-Odd/Repo-04/assets/147175306/79a5e417-314a-4059-9020-8b166962379e)
+![IMG_9048](https://github.com/R-Division-2023-24-Odd/Repo-04/assets/147175306/b17264c5-ee64-49ad-9a0f-59154c99dd25)
+
+
