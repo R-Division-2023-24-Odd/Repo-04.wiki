@@ -42,7 +42,7 @@
 
 # 3.Flow chart
 ### 1.Cleaning unit
-![c-unit](https://github.com/R-Division-2023-24-Odd/Repo-04/assets/149150438/92872831-2d43-48a4-89f5-2339512442b4)
+![c-unit](https://github.com/R-Division-2023-24-Odd/Repo-04/assets/149150438/67125f24-ee99-482d-94d0-9dfad46f0eb5)
 
 ### 2.Storing unit 
 ![s-unit](https://github.com/R-Division-2023-24-Odd/Repo-04/assets/149150438/a5b1e62d-fb6e-42ac-a14f-20947c3c1b80)
