@@ -14,7 +14,7 @@
 
 ### 5.Wheel Hinges
 ### 6.Front Support Hinges
-![fsh](https://github.com/R-Division-2023-24-Odd/Repo-04/assets/149150438/16e558d8-a6d6-470e-bd3a-9a840b98e653)
+![fhs](https://github.com/R-Division-2023-24-Odd/Repo-04/assets/149150438/2c9693f7-7776-4510-ae6d-f5313b1fe08d)
 
 ### 7.Flanges
 ### 8.Belt
