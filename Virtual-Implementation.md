@@ -10,9 +10,12 @@
 ![PHOTO-2023-11-08-12-03-24](https://github.com/R-Division-2023-24-Odd/Repo-04/assets/147175306/7faa3a95-2546-4060-8553-f9b9a7469f19)
 
 ### 4.Base
-D:\1st Sem\Projects and Assignments\EE\Arduino project
+![b](https://github.com/R-Division-2023-24-Odd/Repo-04/assets/149150438/7f148f19-824b-4093-882c-d9afc7f14c54)
+
 ### 5.Wheel Hinges
 ### 6.Front Support Hinges
+![fsh](https://github.com/R-Division-2023-24-Odd/Repo-04/assets/149150438/16e558d8-a6d6-470e-bd3a-9a840b98e653)
+
 ### 7.Flanges
 ### 8.Belt
 
