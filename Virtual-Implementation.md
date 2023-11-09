@@ -31,7 +31,7 @@
 ### 5.Bluetooth motion control
 ![Screenshot 2023-11-08 at 12 49 34 PM](https://github.com/R-Division-2023-24-Odd/Repo-04/assets/147175306/ff29eb01-eae8-4753-a17c-f70c31c0b3ca)
 
-# Flow chart
+# 3.Flow chart
 ### 1.Cleaning unit
 ### 2.Storing unit 
 ### 3.Indication unit
