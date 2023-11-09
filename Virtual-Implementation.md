@@ -13,10 +13,14 @@
 ![Screenshot 2023-11-09 200943](https://github.com/R-Division-2023-24-Odd/Repo-04/assets/149150438/87aefe8f-ff46-4ace-9079-c3a4c5dbedb5)
 
 ### 5.Wheel Hinges
+![wh](https://github.com/R-Division-2023-24-Odd/Repo-04/assets/149150438/b5de7ddc-9c6b-4de7-9676-49faa93ba4fa)
+
 ### 6.Front Support Hinges
 ![fhs](https://github.com/R-Division-2023-24-Odd/Repo-04/assets/149150438/2c9693f7-7776-4510-ae6d-f5313b1fe08d)
 
 ### 7.Flanges
+![f](https://github.com/R-Division-2023-24-Odd/Repo-04/assets/149150438/0a5a211a-632a-4b34-80f2-83a7b0e2495f)
+
 ### 8.Belt
 ![HTD 14M](https://github.com/R-Division-2023-24-Odd/Repo-04/assets/149150438/266c9758-299b-4e28-9d64-3047960855f2)
 
