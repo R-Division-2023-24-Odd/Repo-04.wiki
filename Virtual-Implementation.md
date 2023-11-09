@@ -18,6 +18,11 @@
 
 ### 7.Flanges
 ### 8.Belt
+![HTD 14M](https://github.com/R-Division-2023-24-Odd/Repo-04/assets/149150438/266c9758-299b-4e28-9d64-3047960855f2)
+
+### 9.Brush Holder
+![original](https://github.com/R-Division-2023-24-Odd/Repo-04/assets/149150438/a7e6aa53-e698-48c4-9eeb-7682b0c89c92)
+
 
 # 2.Circuit
 ### 1.Moving Unit Wheel
