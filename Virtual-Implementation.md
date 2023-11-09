@@ -17,6 +17,8 @@
 
 # 2.Circuit
 ### 1.Moving Unit Wheel
+![circuit](https://github.com/R-Division-2023-24-Odd/Repo-04/assets/147175306/be81caaf-5591-4385-8c10-101e3441ef8d)
+
 ### 2.Indication of ON/OFF
 ### 3.Brush Motion
 ![Screenshot 2023-11-08 at 12 53 48 PM](https://github.com/R-Division-2023-24-Odd/Repo-04/assets/147175306/152776c1-7601-4806-84d5-385fc4d5fe0b)
