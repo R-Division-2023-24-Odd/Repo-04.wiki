@@ -25,6 +25,9 @@
 ### 8.Belt Holder
 ![Screenshot 2023-11-10 155832](https://github.com/R-Division-2023-24-Odd/Repo-04/assets/149150438/56f1ecdd-5494-48b0-b44d-48ee6c039f26)
 
+### FINAL MODEL
+![Screenshot 2023-11-10 at 8 52 28 PM](https://github.com/R-Division-2023-24-Odd/Repo-04/assets/147175306/c981f9af-1834-456a-80c6-f9be158144c2)
+
 
 
 # 2.Circuit
