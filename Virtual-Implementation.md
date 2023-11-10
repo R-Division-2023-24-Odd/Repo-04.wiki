@@ -60,7 +60,4 @@
 # 4.2D diagram
 ![IMG_9047](https://github.com/R-Division-2023-24-Odd/Repo-04/assets/147175306/79a5e417-314a-4059-9020-8b166962379e)
 ![IMG_9048](https://github.com/R-Division-2023-24-Odd/Repo-04/assets/147175306/b17264c5-ee64-49ad-9a0f-59154c99dd25)
-![WhatsApp Image 2023-11-10 at 11 53 47_64719f1f](https://github.com/R-Division-2023-24-Odd/Repo-04/assets/149150438/7ba7bef4-2d1e-493c-b785-186892636993)
-
-
-
+![IMG_9057](https://github.com/R-Division-2023-24-Odd/Repo-04/assets/147175306/58d13ed0-b960-486f-9231-6c1500f96f33)
