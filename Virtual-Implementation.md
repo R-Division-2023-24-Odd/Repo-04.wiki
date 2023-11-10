@@ -10,7 +10,7 @@
 ![PHOTO-2023-11-08-12-03-24](https://github.com/R-Division-2023-24-Odd/Repo-04/assets/147175306/7faa3a95-2546-4060-8553-f9b9a7469f19)
 
 ### 4.Base
-![Screenshot 2023-11-10 095845](https://github.com/R-Division-2023-24-Odd/Repo-04/assets/149150438/f9c9ef15-88a0-48f1-be34-1c0d3158891a)
+![Screenshot 2023-11-10 095845](https://github.com/R-Division-2023-24-Odd/Repo-04/assets/149150438/9ceecbe9-1073-4431-a987-5ada225f6022)
 
 ### 5.Wheel Hinges
 ![wh](https://github.com/R-Division-2023-24-Odd/Repo-04/assets/149150438/6c350d82-00c0-42d3-883c-473bdfd60fd9)
@@ -25,8 +25,9 @@
 ### 8.Belt
 ![HTD 14M](https://github.com/R-Division-2023-24-Odd/Repo-04/assets/149150438/266c9758-299b-4e28-9d64-3047960855f2)
 
-### 9.Brush Holder
-![original](https://github.com/R-Division-2023-24-Odd/Repo-04/assets/149150438/a7e6aa53-e698-48c4-9eeb-7682b0c89c92)
+### 9.Belt Holder
+![Screenshot 2023-11-10 155832](https://github.com/R-Division-2023-24-Odd/Repo-04/assets/149150438/56f1ecdd-5494-48b0-b44d-48ee6c039f26)
+
 
 
 # 2.Circuit
@@ -59,5 +60,7 @@
 # 4.2D diagram
 ![IMG_9047](https://github.com/R-Division-2023-24-Odd/Repo-04/assets/147175306/79a5e417-314a-4059-9020-8b166962379e)
 ![IMG_9048](https://github.com/R-Division-2023-24-Odd/Repo-04/assets/147175306/b17264c5-ee64-49ad-9a0f-59154c99dd25)
+![WhatsApp Image 2023-11-10 at 11 53 47_64719f1f](https://github.com/R-Division-2023-24-Odd/Repo-04/assets/149150438/7ba7bef4-2d1e-493c-b785-186892636993)
+
 
 
