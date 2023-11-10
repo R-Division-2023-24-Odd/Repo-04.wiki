@@ -22,10 +22,7 @@
 ### 7.Flanges
 ![image](https://github.com/R-Division-2023-24-Odd/Repo-04/assets/149150438/eda3dc3c-64ec-4407-8377-94ce51b6a709)
 
-### 8.Belt
-![HTD 14M](https://github.com/R-Division-2023-24-Odd/Repo-04/assets/149150438/266c9758-299b-4e28-9d64-3047960855f2)
-
-### 9.Belt Holder
+### 8.Belt Holder
 ![Screenshot 2023-11-10 155832](https://github.com/R-Division-2023-24-Odd/Repo-04/assets/149150438/56f1ecdd-5494-48b0-b44d-48ee6c039f26)
 
 
