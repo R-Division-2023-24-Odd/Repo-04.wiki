@@ -26,7 +26,9 @@
 ![Screenshot 2023-11-10 155832](https://github.com/R-Division-2023-24-Odd/Repo-04/assets/149150438/56f1ecdd-5494-48b0-b44d-48ee6c039f26)
 
 ### FINAL MODEL
-![Screenshot 2023-11-10 at 8 52 28 PM](https://github.com/R-Division-2023-24-Odd/Repo-04/assets/147175306/c981f9af-1834-456a-80c6-f9be158144c2)
+|Top View|Down View|
+|--------|---------|
+|![Screenshot 2023-11-20 at 9 33 14 PM](https://github.com/R-Division-2023-24-Odd/Repo-04/assets/147175306/49be137a-06e0-4656-beb3-ad8641d87ffd)|![Screenshot 2023-11-20 at 9 34 16 PM](https://github.com/R-Division-2023-24-Odd/Repo-04/assets/147175306/8528795d-b20d-414e-b45a-68101537c373)|
 
 
 
