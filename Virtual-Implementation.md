@@ -1,29 +1,14 @@
 # 1.3D Model
-
-### 1.Wheel
-![Screenshot 2023-11-08 at 11 54 02 AM](https://github.com/R-Division-2023-24-Odd/Repo-04/assets/147175306/3d21a532-ace4-4c15-8c47-bf7622592576)
-
-### 2.Brush
-![Screenshot 2023-11-08 at 12 17 46 PM](https://github.com/R-Division-2023-24-Odd/Repo-04/assets/147175306/6ffd4666-183f-445f-a101-afd19891d674)
-
-### 3.Long Hinges
-![PHOTO-2023-11-08-12-03-24](https://github.com/R-Division-2023-24-Odd/Repo-04/assets/147175306/7faa3a95-2546-4060-8553-f9b9a7469f19)
-
-### 4.Base
-![Screenshot 2023-11-10 095845](https://github.com/R-Division-2023-24-Odd/Repo-04/assets/149150438/9ceecbe9-1073-4431-a987-5ada225f6022)
-
-### 5.Wheel Hinges
-![wh](https://github.com/R-Division-2023-24-Odd/Repo-04/assets/149150438/6c350d82-00c0-42d3-883c-473bdfd60fd9)
-
-
-### 6.Front Support Hinges
-![fhs](https://github.com/R-Division-2023-24-Odd/Repo-04/assets/149150438/2c9693f7-7776-4510-ae6d-f5313b1fe08d)
-
-### 7.Flanges
-![image](https://github.com/R-Division-2023-24-Odd/Repo-04/assets/149150438/eda3dc3c-64ec-4407-8377-94ce51b6a709)
-
-### 8.Belt Holder
-![Screenshot 2023-11-10 155832](https://github.com/R-Division-2023-24-Odd/Repo-04/assets/149150438/56f1ecdd-5494-48b0-b44d-48ee6c039f26)
+|Sl.NO|Name|Image|
+|-----|----|-----|
+|1|Wheel|![Screenshot 2023-11-08 at 11 54 02 AM](https://github.com/R-Division-2023-24-Odd/Repo-04/assets/147175306/3d21a532-ace4-4c15-8c47-bf7622592576)|
+|2|Brush|![Screenshot 2023-11-08 at 12 17 46 PM](https://github.com/R-Division-2023-24-Odd/Repo-04/assets/147175306/6ffd4666-183f-445f-a101-afd19891d674)|
+|3|Long Hinges|![PHOTO-2023-11-08-12-03-24](https://github.com/R-Division-2023-24-Odd/Repo-04/assets/147175306/7faa3a95-2546-4060-8553-f9b9a7469f19)|
+|4|Base|![Screenshot 2023-11-10 095845](https://github.com/R-Division-2023-24-Odd/Repo-04/assets/149150438/9ceecbe9-1073-4431-a987-5ada225f6022)|
+|5|Wheel Hinges|![wh](https://github.com/R-Division-2023-24-Odd/Repo-04/assets/149150438/6c350d82-00c0-42d3-883c-473bdfd60fd9)|
+|6|Front Support Hinges|![fhs](https://github.com/R-Division-2023-24-Odd/Repo-04/assets/149150438/2c9693f7-7776-4510-ae6d-f5313b1fe08d)|
+|7|Flanges|![image](https://github.com/R-Division-2023-24-Odd/Repo-04/assets/149150438/eda3dc3c-64ec-4407-8377-94ce51b6a709)|
+|8|Belt Holder|![Screenshot 2023-11-10 155832](https://github.com/R-Division-2023-24-Odd/Repo-04/assets/149150438/56f1ecdd-5494-48b0-b44d-48ee6c039f26)|
 
 ### FINAL MODEL
 |Top View|Down View|
