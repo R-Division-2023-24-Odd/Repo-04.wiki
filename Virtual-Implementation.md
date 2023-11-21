@@ -25,6 +25,7 @@
 |4|Obstacle Detection|![obstacle detection circuit](https://github.com/R-Division-2023-24-Odd/Repo-04/assets/149150438/f54e6a32-9d08-44be-9f10-f62e8c1769ce)|
 |5|Bluetooth motion control|![bluetooth module circuit](https://github.com/R-Division-2023-24-Odd/Repo-04/assets/149150438/55ea46ca-c18b-4c43-bbe8-3fa29d4a7761)|
 
+
 # 3.Flow chart
 ### 1.Cleaning unit
 ![c-unit](https://github.com/R-Division-2023-24-Odd/Repo-04/assets/149150438/67125f24-ee99-482d-94d0-9dfad46f0eb5)
@@ -34,6 +35,7 @@
 
 ### 3.Indication unit
 ![i-unit](https://github.com/R-Division-2023-24-Odd/Repo-04/assets/149150438/9837dec0-f671-4524-9986-5c2559ad7946)
+
 
 
 # 4.2D diagram
