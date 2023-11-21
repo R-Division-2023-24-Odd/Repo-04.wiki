@@ -43,3 +43,9 @@
 ||||
 |-----|-----|-----|
 |![IMG_9047](https://github.com/R-Division-2023-24-Odd/Repo-04/assets/147175306/79a5e417-314a-4059-9020-8b166962379e)|![IMG_9048](https://github.com/R-Division-2023-24-Odd/Repo-04/assets/147175306/b17264c5-ee64-49ad-9a0f-59154c99dd25)|![IMG_9057](https://github.com/R-Division-2023-24-Odd/Repo-04/assets/147175306/58d13ed0-b960-486f-9231-6c1500f96f33)|
+
+
+# 5.Motor and Adapter selection
+||||
+|![motor selection](https://github.com/R-Division-2023-24-Odd/Repo-04/assets/149150438/03ea0b01-a27f-4a2b-8801-d73ec87792d0)|![adapter selection](https://github.com/R-Division-2023-24-Odd/Repo-04/assets/149150438/ad20d546-46e1-4bc1-aef2-7b00d922a886)|
+
