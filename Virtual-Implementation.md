@@ -23,8 +23,8 @@
 |1|Moving Unit Wheel|![circuit](https://github.com/R-Division-2023-24-Odd/Repo-04/assets/147175306/be81caaf-5591-4385-8c10-101e3441ef8d)|
 |2|Indication of ON/OFF|![Screenshot 2023-11-09 at 3 33 14 PM](https://github.com/R-Division-2023-24-Odd/Repo-04/assets/147175306/e445081d-85dc-4693-a358-3b8165f3705c)|
 |3|Brush Motion|![Screenshot 2023-11-08 at 12 53 48 PM](https://github.com/R-Division-2023-24-Odd/Repo-04/assets/147175306/152776c1-7601-4806-84d5-385fc4d5fe0b)|
-|4|Obstacle Detection|![Screenshot 2023-11-08 at 12 47 47 PM](https://github.com/R-Division-2023-24-Odd/Repo-04/assets/147175306/7dc8d4b2-1e3c-4e91-90c2-f7865e598bc2)|
-|5|Bluetooth motion control|![Screenshot 2023-11-08 at 12 49 34 PM](https://github.com/R-Division-2023-24-Odd/Repo-04/assets/147175306/ff29eb01-eae8-4753-a17c-f70c31c0b3ca)|
+|4|Obstacle Detection|![obstacle detection circuit](https://github.com/R-Division-2023-24-Odd/Repo-04/assets/149150438/f54e6a32-9d08-44be-9f10-f62e8c1769ce)|
+|5|Bluetooth motion control|![bluetooth module circuit](https://github.com/R-Division-2023-24-Odd/Repo-04/assets/149150438/55ea46ca-c18b-4c43-bbe8-3fa29d4a7761)|
 
 # 3.Flow chart
 ### 1.Cleaning unit
