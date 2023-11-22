@@ -47,6 +47,6 @@
 
 # 5.Motor and Adapter selection
 ||||
-|-----|-----|-----|
+|-----|-----|
 |![motor selection](https://github.com/R-Division-2023-24-Odd/Repo-04/assets/149150438/03ea0b01-a27f-4a2b-8801-d73ec87792d0)|![adapter selection](https://github.com/R-Division-2023-24-Odd/Repo-04/assets/149150438/ad20d546-46e1-4bc1-aef2-7b00d922a886)|
 
