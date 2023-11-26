@@ -14,7 +14,7 @@
 ### FINAL MODEL
 |Top View|Down View|
 |--------|---------|
-|![Screenshot 2023-11-21 at 10 11 58 PM](https://github.com/R-Division-2023-24-Odd/Repo-04/assets/147175306/07668a9c-d79b-4124-90a2-9947c360b444)|![Screenshot 2023-11-21 at 10 12 09 PM](https://github.com/R-Division-2023-24-Odd/Repo-04/assets/147175306/ddbacd4a-f9f7-45fa-8b43-517ede91d330)|
+|![Screenshot 2023-11-24 at 10 29 44 AM](https://github.com/R-Division-2023-24-Odd/Repo-04/assets/147175306/dae9b8a9-86e9-4e0e-bcaf-cfb5c6c24110)|![Screenshot 2023-11-24 at 10 29 50 AM](https://github.com/R-Division-2023-24-Odd/Repo-04/assets/147175306/185e0fb0-c96a-4625-8a99-82dc26f9a8d6)|
 
 
 # 2.Circuit
